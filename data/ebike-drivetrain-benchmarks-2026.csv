@@ -1,0 +1,5 @@
+presetId,chainringMain,chainringSmall,cassetteRange,wheelSize,circumferenceMm,minRatio,maxRatio,totalGearRangePct,minGearInches,maxGearInches,minSpeedKmhAt85Rpm,maxSpeedKmhAt85Rpm,maxClimbGradePctAt240W
+mtb_1x12,32,0,10-52T (12-speed),29x2.25,2295,0.62,3.2,520,17.7,92,7.2,37.5,16.4
+gravel_1x11,42,0,11-42T (11-speed),700x40c,2224,1,3.82,382,27.9,106.4,11.3,43.3,10
+road_2x11,50,34,11-32T (11-speed),700x28c,2136,1.06,4.55,428,28.4,121.7,11.6,49.5,9.7
+ebike_1x9,44,0,11-36T (9-speed),27.5x2.2,2180,1.22,4,327,33.4,109.3,13.6,44.5,8.1
